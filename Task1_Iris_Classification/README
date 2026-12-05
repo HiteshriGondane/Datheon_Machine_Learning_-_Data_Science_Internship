@@ -1,0 +1,148 @@
+# 🌸 Iris Flower Classification
+
+### Multi-Class Benchmark Classification Pipeline
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/Internship-Datheon-blueviolet?style=for-the-badge](https://img.shields.io/badge/Internship-Datheon-blueviolet?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Domain-Machine%20Learning-blue?style=for-the-badge](https://img.shields.io/badge/Domain-Machine%20Learning-blue?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Status-Completed-success?style=for-the-badge](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)"/> \</p>
+
+## 📌 Project Overview
+
+This project is part of **Week 1 – Task 1** of my 4-week Datheon Artificial Intelligence, Machine Learning & Data Science Internship.
+
+The objective is to develop an end-to-end multi-class classification pipeline using the famous **Iris Flower Dataset** and compare the performance of two machine learning algorithms.
+
+## 🎯 Project Objectives
+
+- Perform Exploratory Data Analysis (EDA).
+- Prepare features and target variables.
+- Split data into training and testing sets (80:20).
+- Apply feature scaling using StandardScaler.
+- Train Logistic Regression and Decision Tree models.
+- Evaluate and compare model performance.
+- Visualize confusion matrices and decision boundaries.
+
+## 🌼 Dataset Information
+
+The Iris dataset contains 150 flower samples with four numerical features and three target classes.
+
+| Feature      | Description          |
+| ------------ | -------------------- |
+| Sepal Length | Length of the sepal  |
+| Sepal Width  | Width of the sepal   |
+| Petal Length | Length of the petal  |
+| Petal Width  | Width of the petal   |
+| Species      | Iris flower category |
+
+**Target Classes:**
+
+- Iris Setosa
+- Iris Versicolor
+- Iris Virginica
+
+## 🛠️ Technologies Used
+
+| Technology       | Purpose                   |
+| ---------------- | ------------------------- |
+| Python           | Programming               |
+| Pandas           | Data manipulation         |
+| NumPy            | Numerical operations      |
+| Matplotlib       | Data visualization        |
+| Seaborn          | Statistical visualization |
+| Scikit-learn     | Machine Learning          |
+| Jupyter Notebook | Development environment   |
+
+## ⚙️ Project Workflow
+
+1. Import Python libraries.
+2. Load the Iris dataset.
+3. Perform EDA and visualize feature relationships.
+4. Separate input features and target variable.
+5. Split the dataset into training and testing sets.
+6. Standardize features using StandardScaler.
+7. Train Logistic Regression.
+8. Train Decision Tree Classifier.
+9. Evaluate models using performance metrics.
+10. Compare model performance.
+11. Generate classification reports and confusion matrices.
+12. Apply PCA for 2D decision boundary visualization.
+
+## 🤖 Machine Learning Algorithms
+
+**1. Logistic Regression**
+
+A supervised classification algorithm used to predict the probability of different flower classes.
+
+**2. Decision Tree Classifier**
+
+A supervised learning algorithm that makes predictions using a tree-like structure of decision rules.
+
+## 📊 Evaluation Metrics
+
+Both models are evaluated using:
+
+- Accuracy
+- Precision
+- Recall
+- F1-Score
+
+A model comparison table and bar chart are used to compare their performance.
+
+## 📈 Visualizations
+
+The project includes:
+
+- Pair Plot for feature relationships
+- Model Performance Comparison
+- Classification Reports
+- Confusion Matrix Heatmaps
+- PCA-based Decision Boundary Plots
+
+## 📂 Project Structure
+
+```text
+Week1_Task1_Iris_Classification/
+│
+├── Iris_Classification.ipynb
+├── iris.csv
+└── README.md
+```
+
+## ▶️ How to Run the Project
+
+1. Clone or download this repository.
+2. Open Jupyter Notebook.
+3. Keep `iris.csv` and `Iris_Classification.ipynb` in the same folder.
+4. Open `Iris_Classification.ipynb`.
+5. Run all cells sequentially.
+
+Install required libraries if needed:
+
+```bash
+pip install pandas numpy matplotlib seaborn scikit-learn
+```
+
+## 🎓 Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Building a complete machine learning classification pipeline.
+- Understanding supervised learning algorithms.
+- Performing data preprocessing and feature scaling.
+- Evaluating multi-class classification models.
+- Visualizing model predictions and decision boundaries.
+
+## 👩‍💻 Internship Details
+
+**Organization:** Datheon
+**Internship:** Artificial Intelligence, Machine Learning & Data Science
+**Duration:** 4 Weeks
+**Task:** Week 1 – Task 1
+**Mode:** Virtual
+
+---
+
+### ⭐ Project Status: Completed
+
+*Learning by doing, building with Python, and exploring Machine Learning!*
+
+**Thank you for visiting my project repository.**
+
