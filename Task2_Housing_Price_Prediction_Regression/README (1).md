@@ -110,8 +110,6 @@ flowchart TD
     style J fill:#fef9c3,stroke:#ca8a04,color:#713f12
 ```
 
-```
-
 ## 🧹 What happens to the data?
 
 <table>
@@ -247,6 +245,8 @@ The notebook plots the residual distribution for Ridge and compares residual den
 <img alt="Statsmodels" src="https://img.shields.io/badge/Statsmodels-4051B5?style=flat-square">
 <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white">
 </p>
+
+---
 
 ## 🚀 Run the project
 
