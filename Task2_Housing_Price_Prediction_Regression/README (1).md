@@ -187,7 +187,8 @@ The notebook creates the following plots. To show them here on GitHub, save each
 
 <br>
 
-![Actual vs Predicted](outputs/actual_vs_predicted.png)
+<img width="862" height="655" alt="Actual vs Predicted" src="https://github.com/user-attachments/assets/ec610d72-ba58-4b52-bbb8-56287677d1b0" />
+
 
 </td>
 <td width="50%" align="center">
@@ -196,7 +197,8 @@ The notebook creates the following plots. To show them here on GitHub, save each
 
 <br>
 
-![Residual distribution](outputs/residual_distribution.png)
+<img width="957" height="561" alt="Residual Distribution" src="https://github.com/user-attachments/assets/0c5a5d09-58fb-46b1-8ad6-13c694ef9422" />
+
 
 </td>
 </tr>
@@ -207,7 +209,8 @@ The notebook creates the following plots. To show them here on GitHub, save each
 
 <br>
 
-![Model comparison](outputs/model_comparison.png)
+<img width="1021" height="657" alt="Model error Comparison" src="https://github.com/user-attachments/assets/f452760e-c0de-433b-bda5-9fc9c6047a5d" />
+
 
 </td>
 <td width="50%" align="center">
@@ -216,7 +219,8 @@ The notebook creates the following plots. To show them here on GitHub, save each
 
 <br>
 
-![Ridge coefficients](outputs/ridge_coefficients.png)
+<img width="1317" height="592" alt="Ridge Coefficients" src="https://github.com/user-attachments/assets/a843f75d-098e-4f06-9906-17898986a3e0" />
+
 
 </td>
 </tr>
