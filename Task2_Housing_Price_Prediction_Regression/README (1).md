@@ -79,25 +79,37 @@ Lasso Tuned achieved the lowest test RMSE and MAE and the highest test R² among
 
 </details>
 
-## 🧭 Project workflow
+
+## 🔄 Project Workflow
 
 ```mermaid
 flowchart TD
-    A["🏠 California Housing CSV"] --> B["Explore & inspect data"]
-    B --> C["Median imputation"]
-    C --> D["Create 3 engineered features"]
-    D --> E["One-hot encode ocean_proximity"]
-    E --> F["VIF multicollinearity analysis"]
-    F --> G["80/20 train-test split"]
-    G --> H["Standardize features"]
-    H --> I["OLS baseline"]
-    H --> J["Ridge + GridSearchCV"]
-    H --> K["Lasso + GridSearchCV"]
-    I --> L["Test-set evaluation"]
-    J --> L
-    K --> L
-    L --> M["Compare RMSE · MAE · R²"]
-    M --> N["Lasso Tuned: best test result"]
+    A["🏠 California Housing Dataset"] --> B["🔍 Data Analysis"]
+    B --> C["🧹 Data Preprocessing"]
+    C --> D["⚙️ Feature Engineering"]
+    D --> E["📊 Train-Test Split"]
+    E --> F["🤖 Train Regression Models"]
+
+    F --> G["Ridge Regression"]
+    F --> H["Lasso Regression"]
+
+    G --> I["📈 Model Evaluation"]
+    H --> I
+
+    I --> J["🏆 Best Model Selection"]
+
+    style A fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+    style B fill:#e0f2fe,stroke:#0284c7,color:#075985
+    style C fill:#dcfce7,stroke:#16a34a,color:#14532d
+    style D fill:#fef3c7,stroke:#d97706,color:#78350f
+    style E fill:#f3e8ff,stroke:#9333ea,color:#581c87
+    style F fill:#ede9fe,stroke:#7c3aed,color:#4c1d95
+    style G fill:#d1fae5,stroke:#059669,color:#064e3b
+    style H fill:#fce7f3,stroke:#db2777,color:#831843
+    style I fill:#ffedd5,stroke:#ea580c,color:#9a3412
+    style J fill:#fef9c3,stroke:#ca8a04,color:#713f12
+```
+
 ```
 
 ## 🧹 What happens to the data?
@@ -268,7 +280,6 @@ California_Housing_Price_Prediction/
 ├── California_Housing_Price_Prediction.ipynb
 ├── housing.csv
 ├── README.md
-├── requirements.txt
 │
 └── outputs/
     ├── actual_vs_predicted.png
