@@ -297,64 +297,76 @@ The following image references are intended for the original charts exported fro
 #### 1. Exploratory Data Analysis
 
 **Customer Churn Distribution**
+<img width="805" height="555" alt="image" src="https://github.com/user-attachments/assets/332575ff-e6a7-4520-9057-e4625880c65d" />
 
-![Customer Churn Distribution](results/EDA/churn_distribution.png)
 
 **Customer Churn by Gender**
 
-![Customer Churn by Gender](results/EDA/churn_by_gender.png)
+<img width="767" height="540" alt="image" src="https://github.com/user-attachments/assets/651dcd5a-64ec-449f-8d63-ba929eca77a9" />
+
 
 **Customer Churn by Contract Type**
 
-![Customer Churn by Contract Type](results/EDA/churn_by_contract.png)
+<img width="886" height="552" alt="image" src="https://github.com/user-attachments/assets/001f877e-1ec5-46cc-8633-25569f9b4e4e" />
+
 
 **Monthly Charges vs Customer Churn**
 
-![Monthly Charges vs Customer Churn](results/EDA/monthly_charges_vs_churn.png)
+<img width="855" height="547" alt="image" src="https://github.com/user-attachments/assets/423ee6a7-2ec0-438e-84b2-5059c006884b" />
+
 
 **Customer Tenure vs Churn**
 
-![Customer Tenure vs Churn](results/EDA/tenure_vs_churn.png)
+<img width="862" height="542" alt="image" src="https://github.com/user-attachments/assets/7777ab03-f8a8-4f80-9803-0100df164e6b" />
+
 
 #### 2. SMOTE Analysis
 
 **Class Distribution Before SMOTE**
 
-![Class Distribution Before SMOTE](results/SMOTE_Analysis/before_smote.png)
+<img width="715" height="522" alt="image" src="https://github.com/user-attachments/assets/4be7058a-63d7-4889-8999-6464dbc172e5" />
+
 
 **Class Distribution After SMOTE**
 
-![Class Distribution After SMOTE](results/SMOTE_Analysis/after_smote.png)
+<img width="720" height="531" alt="image" src="https://github.com/user-attachments/assets/b1bfca37-1efa-40e8-96fa-81fb39645b2f" />
+
 
 #### 3. Model Evaluation
 
 **ROC Curve — Random Forest vs XGBoost**
 
-![ROC Curve](results/Model_Evaluation/roc_curve.png)
+<img width="937" height="651" alt="image" src="https://github.com/user-attachments/assets/20a11f68-6d3e-4ee2-8603-4a8713bbce4c" />
+
 
 **Random Forest Confusion Matrix**
 
-![Random Forest Confusion Matrix](results/Model_Evaluation/random_forest_confusion_matrix.png)
+<img width="637" height="552" alt="image" src="https://github.com/user-attachments/assets/c1252d1e-a0ef-4934-8b50-21a564cbab56" />
+
 
 **XGBoost Confusion Matrix**
 
-![XGBoost Confusion Matrix](results/Model_Evaluation/xgboost_confusion_matrix.png)
+<img width="632" height="547" alt="image" src="https://github.com/user-attachments/assets/4aa433ce-d94a-4f80-be28-537fa976192e" />
+
 
 #### 4. Feature Importance
 
 **Random Forest — Top 10 Features**
 
-![Random Forest Feature Importance](results/Feature_Importance/random_forest_feature_importance.png)
+<img width="1327" height="646" alt="image" src="https://github.com/user-attachments/assets/5e376970-a0a3-414c-a84c-54f47297e021" />
+
 
 **XGBoost — Top 10 Features**
 
-![XGBoost Feature Importance](results/Feature_Importance/xgboost_feature_importance.png)
+<img width="1330" height="622" alt="image" src="https://github.com/user-attachments/assets/8d324752-e0f2-405d-b22d-ac60e65da8ac" />
+
 
 #### 5. Model Comparison
 
 **Random Forest vs XGBoost**
 
-![Model Comparison](results/Model_Comparison/model_comparison.png)
+<img width="940" height="550" alt="image" src="https://github.com/user-attachments/assets/b4e3a47c-0099-4e77-aa33-dacdb031504e" />
+
 
 ---
 
@@ -383,7 +395,7 @@ Predictive analytics can help businesses identify customers at risk of leaving a
 </div>
 
 ---
-
+<div align="center">
 ## 👩‍💻 09 / Author & Connect
 
 ### LET'S CONNECT!
@@ -393,11 +405,11 @@ Designed and developed with curiosity, learning, and a passion for data science.
 **Hiteshri Gondane**  
 B.Tech Student | Aspiring Data Scientist
 
-| Platform | Link |
-|---|---|
-| 🐙 **GitHub** | [github.com/HiteshriGondane](https://github.com/HiteshriGondane) |
-| 💼 **LinkedIn** | [linkedin.com/in/hiteshri-gondane-330a06342](https://www.linkedin.com/in/hiteshri-gondane-330a06342/) |
-
+| Platform |
+|---|
+[<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">](https://github.com/HiteshriGondane)
+&nbsp;&nbsp;
+[<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">](https://www.linkedin.com/in/hiteshri-gondane-330a06342/)
 <div align="center">
 
 ### 💜 THANK YOU FOR VISITING!
