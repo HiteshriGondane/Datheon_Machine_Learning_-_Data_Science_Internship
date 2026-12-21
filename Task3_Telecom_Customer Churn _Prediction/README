@@ -1,0 +1,57 @@
+<div align="center">
+
+# 📊 CUSTOMER CHURN PREDICTION SYSTEM
+
+### 🤖 Predicting Customer Churn with Machine Learning
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10+-blue?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-orange?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Random%20Forest-Classifier-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/XGBoost-Classifier-red?style=for-the-badge" />
+</p>
+
+
+**An ML-based solution to identify customers who are likely to leave a telecom service.**
+
+</div>
+
+---
+
+## 🧭 QUICK NAVIGATION
+
+<p align="center">
+  <a href="#overview">📌 Overview</a> •
+  <a href="#dataset">📂 Dataset</a> •
+  <a href="#workflow">⚙️ Workflow</a> •
+  <a href="#models">🧠 Models</a> •
+  <a href="#results">🏆 Results</a> •
+  <a href="#visualizations">📈 Visualizations</a> •
+  <a href="#installation">🚀 Run Project</a>
+</p>
+
+---
+# 📊 Customer Churn Prediction System
+### Machine Learning Classification using Random Forest & XGBoost
+
+Predict telecom customer churn. Compare two machine learning models. Identify customers at risk of leaving.
+
+[📓 Open Notebook](#) · [🏆 Model Results](#results) · [🔄 Workflow](#workflow)
+
+---
+
+## ✨ At a glance
+
+### 7,043
+Customer records
+
+### 20
+Input features
+
+### 2
+Classification models
+
+### 5-fold
+Cross-validation
+
+> Project goal: Predict whether a telecom customer will leave the service using machine learning.
