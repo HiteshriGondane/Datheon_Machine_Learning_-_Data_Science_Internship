@@ -1,8 +1,33 @@
+<div align="center">
+
 # 📊 CUSTOMER CHURN PREDICTION SYSTEM
 
-### AI-Powered Telecom Customer Retention | Random Forest & XGBoost
+### 🤖 Predicting Customer Churn with Machine Learning
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.10+-blue?logo=python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)" />   \<img src="[https://img.shields.io/badge/Machine%20Learning-Ensemble-green](https://img.shields.io/badge/Machine%20Learning-Ensemble-green)" />   \<img src="[https://img.shields.io/badge/Random%20Forest-Classifier-orange](https://img.shields.io/badge/Random%20Forest-Classifier-orange)" />   \<img src="[https://img.shields.io/badge/XGBoost-Classifier-red](https://img.shields.io/badge/XGBoost-Classifier-red)" />   \<img src="[https://img.shields.io/badge/Status-Completed-success](https://img.shields.io/badge/Status-Completed-success)" /> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Python-Data%20Science-blue?style=for-the-badge&logo=python">
+  <img src="https://img.shields.io/badge/Machine-Learning-orange?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Random%20Forest-Model-green?style=for-the-badge">
+  <img src="https://img.shields.io/badge/XGBoost-Model-red?style=for-the-badge">
+</p>
+
+**An ML-based solution to identify customers who are likely to leave a telecom service.**
+
+</div>
+
+---
+
+## 🧭 QUICK NAVIGATION
+
+<p align="center">
+  <a href="#overview">📌 Overview</a> •
+  <a href="#dataset">📂 Dataset</a> •
+  <a href="#workflow">⚙️ Workflow</a> •
+  <a href="#models">🧠 Models</a> •
+  <a href="#results">🏆 Results</a> •
+  <a href="#visualizations">📈 Visualizations</a> •
+  <a href="#installation">🚀 Run Project</a>
+</p>
 
 ---
 
