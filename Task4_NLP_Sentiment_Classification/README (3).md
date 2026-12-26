@@ -1,651 +1,579 @@
-::: {align="center"}
-`<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EEE5FA,45:D8C5F0,100:9B79C9&height=220&section=header&text=SENTIMENT%20AI&fontSize=52&fontColor=3F2B5B&fontAlignY=38&desc=UNDERSTANDING%20CUSTOMER%20VOICES&descAlignY=60&descSize=17" width="100%" />`{=html}
 
-### 💜 From customer reviews to intelligent sentiment predictions
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:EEE5FA,45:D8C5F0,100:9B79C9&height=220&section=header&text=SENTIMENT%20AI&fontSize=52&fontColor=3F2B5B&fontAlignY=38&desc=UNDERSTANDING%20CUSTOMER%20VOICES&descAlignY=60&descSize=17"
+    width="100%"
+    alt="Sentiment AI - Understanding Customer Voices"
+  />
+</p>
 
-![Datheon](https://img.shields.io/badge/DATHEON-INTERNSHIP-7956A8?style=for-the-badge)
-![NLP](https://img.shields.io/badge/NLP-TEXT%20CLASSIFICATION-8064B3?style=for-the-badge)
-![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/SCIKIT--LEARN-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-**An end-to-end Natural Language Processing project using TF-IDF and
-machine learning.**
-:::
+<h2>📊 Project at a Glance</h2>
 
-------------------------------------------------------------------------
-
-## ✨ 01 / Project at a glance
-
-```{=html}
 <table>
-```
-```{=html}
-<tr>
-```
-```{=html}
-<td align="center" width="25%">
-```
-### 💬
-
-**10** `<br/>`{=html}Original reviews
-
-```{=html}
-</td>
-```
-```{=html}
-<td align="center" width="25%">
-```
-### 🧾
-
-**3** `<br/>`{=html}Dataset columns
-
-```{=html}
-</td>
-```
-```{=html}
-<td align="center" width="25%">
-```
-### 🧠
-
-**2** `<br/>`{=html}ML classifiers
-
-```{=html}
-</td>
-```
-```{=html}
-<td align="center" width="25%">
-```
-### 🔢
-
-**66** `<br/>`{=html}TF-IDF features
-
-```{=html}
-</td>
-```
-```{=html}
-</tr>
-```
-```{=html}
+  <tr>
+    <td align="center" width="25%">
+      <h2>💬</h2>
+      <h2>10</h2>
+      <sub>Original Reviews</sub>
+    </td>
+    <td align="center" width="25%">
+      <h2>🧾</h2>
+      <h2>3</h2>
+      <sub>Dataset Columns</sub>
+    </td>
+    <td align="center" width="25%">
+      <h2>🧠</h2>
+      <h2>2</h2>
+      <sub>ML Classifiers</sub>
+    </td>
+    <td align="center" width="25%">
+      <h2>🔢</h2>
+      <h2>66</h2>
+      <sub>TF-IDF Features</sub>
+    </td>
+  </tr>
 </table>
-```
-  -----------------------------------------------------------------------
-  Project detail                      Description
-  ----------------------------------- -----------------------------------
-  **Project**                         NLP Sentiment Classification using
-                                      TF-IDF
 
-  **Internship**                      Datheon --- Artificial
-                                      Intelligence, Machine Learning &
-                                      Data Science
+---
 
-  **Task**                            Customer review sentiment
-                                      classification
+### 📋 Project Details
 
-  **Dataset**                         Datheon-provided
-                                      `sentiment_reviews.csv`
+| **Category** | **Description** |
+|:---|:---|
+| **Project** | NLP Sentiment Classification using TF-IDF |
+| **Internship** | Datheon — Artificial Intelligence, Machine Learning & Data Science |
+| **Task** | Customer Review Sentiment Classification |
+| **Dataset** | Datheon-provided `sentiment_reviews.csv` |
+| **Approach** | Text Preprocessing → TF-IDF → Model Training → Evaluation → Prediction |
+| **Models** | Multinomial Naive Bayes and Logistic Regression |
 
-  **Approach**                        Text preprocessing → TF-IDF → model
-                                      training → evaluation → prediction
+---
 
-  **Models**                          Multinomial Naive Bayes and
-                                      Logistic Regression
-  -----------------------------------------------------------------------
 
-> **Dataset note:** The original dataset contains 10 reviews and the
-> labels Positive (5), Negative (4), and Neutral (1). Neutral reviews
-> are excluded for the binary classification stage, leaving 9 reviews: 5
-> Positive and 4 Negative. The dataset supplied for the internship is
-> retained unchanged.
+<h2> DATASET DASHBOARD</h2>
+<p align="center">
+  <i>A quick visual overview of the original Datheon customer review dataset.</i>
+</p>
 
-------------------------------------------------------------------------
+<h3 align="center">📊 Original Dataset Overview</h3>
 
-## 🗂️ 02 / Dataset dashboard
+<table>
+  <tr>
+    <td align="center" width="20%">
+      <h2>10</h2>
+      <sub>Total Reviews</sub>
+    </td>
+    <td align="center" width="20%">
+      <h2>3</h2>
+      <sub>Columns</sub>
+    </td>
+    <td align="center" width="20%">
+      <h2>🟢 5</h2>
+      <sub>Positive</sub>
+    </td>
+    <td align="center" width="20%">
+      <h2>🔴 4</h2>
+      <sub>Negative</sub>
+    </td>
+    <td align="center" width="20%">
+      <h2>🟡 1</h2>
+      <sub>Neutral</sub>
+    </td>
+  </tr>
+</table>
 
-::: {align="center"}
-   Original dataset    Value
-  ------------------ ----------
-    Total records      **10**
-       Columns         **3**
-       Positive       🟢 **5**
-       Negative       🔴 **4**
-       Neutral        🟡 **1**
-:::
+<h3>🗂️ Dataset Fields</h3>
 
-### Dataset fields
+<table>
+  <tr>
+    <th>Field</th>
+    <th>Meaning</th>
+  </tr>
+  <tr>
+    <td><code>review_id</code></td>
+    <td>Unique identifier for each review</td>
+  </tr>
+  <tr>
+    <td><code>review_text</code></td>
+    <td>Customer's written feedback</td>
+  </tr>
+  <tr>
+    <td><code>sentiment</code></td>
+    <td>Original sentiment label</td>
+  </tr>
+</table>
 
-  Field           Meaning
-  --------------- -----------------------------------
-  `review_id`     Unique identifier for each review
-  `review_text`   Customer's written feedback
-  `sentiment`     Original sentiment label
+<h3>📈 Original Sentiment Distribution</h3>
 
-### Sentiment distribution
+<table>
+  <tr>
+    <th>Sentiment</th>
+    <th>Distribution</th>
+    <th>Records</th>
+  </tr>
+  <tr>
+    <td>🟢 Positive</td>
+    <td>🟩🟩🟩🟩🟩</td>
+    <td align="center">5 (50%)</td>
+  </tr>
+  <tr>
+    <td>🔴 Negative</td>
+    <td>🟥🟥🟥🟥</td>
+    <td align="center">4 (40%)</td>
+  </tr>
+  <tr>
+    <td>🟡 Neutral</td>
+    <td>🟨</td>
+    <td align="center">1 (10%)</td>
+  </tr>
+</table>
 
-``` mermaid
-pie showData
-    title Original dataset sentiment distribution
-    "Positive — 5" : 5
-    "Negative — 4" : 4
-    "Neutral — 1" : 1
-```
-
-```{=html}
 <details>
-```
-```{=html}
-<summary>
-```
-🔎 Why is the dataset reduced to 9 rows for classification?
-```{=html}
-</summary>
-```
-The original dataset contains three sentiment labels. The notebook
-filters out the single Neutral record to perform binary classification
-between Positive and Negative. The original source dataset itself is not
-replaced or modified.
+  <summary><b>🔎 Why is the dataset reduced to 9 rows for classification?</b></summary>
 
-```{=html}
+  <p>The original dataset contains three sentiment labels: Positive, Negative, and Neutral.</p>
+
+  <p>For the binary classification stage, the notebook excludes the single Neutral record and trains the models using:</p>
+
+  <ul>
+    <li>🟢 5 Positive reviews</li>
+    <li>🔴 4 Negative reviews</li>
+  </ul>
+
+  <p><b>Important:</b> The original Datheon dataset is retained unchanged. Only the classification data is filtered during model preparation.</p>
 </details>
-```
 
-------------------------------------------------------------------------
+---
 
-## 🔄 03 / NLP workflow
 
-::: {align="center"}
-**RAW CUSTOMER REVIEWS**\
-⬇️\
-**TEXT PREPROCESSING**\
-⬇️\
-**TF-IDF VECTORIZATION**\
-⬇️\
-**TRAIN / TEST SPLIT**\
-⬇️\
-**MODEL TRAINING**\
-⬇️\
-**MODEL EVALUATION**\
-⬇️\
-**SENTIMENT PREDICTION**
-:::
 
-``` mermaid
+## 🔄 NLP WORKFLOW
+
+<p align="center">
+  <b>From raw customer feedback to intelligent sentiment prediction</b>
+</p>
+
+```mermaid
 flowchart TD
-    A["Customer Reviews<br/>sentiment_reviews.csv"] --> B["Text Preprocessing"]
-    B --> C["TF-IDF Vectorization"]
-    C --> D["Train / Test Data"]
-    D --> E["Multinomial Naive Bayes"]
-    D --> F["Logistic Regression"]
-    E --> G["Evaluation"]
+    A["Customer Reviews<br/>sentiment_reviews.csv"]
+    B["Text Preprocessing"]
+    C["TF-IDF Vectorization"]
+    D["Train / Test Split"]
+    E["Multinomial Naive Bayes"]
+    F["Logistic Regression"]
+    G["Model Evaluation"]
+    H["New Review Prediction"]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    D --> F
+    E --> G
     F --> G
-    G --> H["New Review Prediction"]
+    G --> H
+
     style A fill:#EEE5FA,stroke:#8E6BB8,color:#392451
     style B fill:#E4F1FF,stroke:#6095C8,color:#244A70
     style C fill:#E4F6EA,stroke:#5C9B70,color:#245A35
+    style D fill:#F3EDFF,stroke:#9B79C9,color:#392451
     style E fill:#FFF0D8,stroke:#D49A43,color:#704A13
     style F fill:#FCE4ED,stroke:#C66D91,color:#79314F
     style G fill:#E9E3FF,stroke:#8A75C7,color:#433477
     style H fill:#EEE5FA,stroke:#8E6BB8,color:#392451
 ```
 
-------------------------------------------------------------------------
+<p align="center">
+  <sub>END-TO-END NLP SENTIMENT CLASSIFICATION PIPELINE</sub>
+</p>
 
-## 🧹 04 / Text preprocessing lab
 
-### Before → After
+---
 
-```{=html}
+
+
+<h2>🧹 TEXT PREPROCESSING LAB</h2>
+<p align="center">
+  <i>Transforming raw customer feedback into clean, meaningful text.</i>
+</p>
+
+<h3 align="center">BEFORE → AFTER</h3>
+
 <table>
-```
-```{=html}
-<tr>
-```
-```{=html}
-<th width="50%">
-```
-RAW CUSTOMER REVIEW
-```{=html}
-</th>
-```
-```{=html}
-<th width="50%">
-```
-CLEANED REVIEW
-```{=html}
-</th>
-```
-```{=html}
-</tr>
-```
-```{=html}
-<tr>
-```
-```{=html}
-<td>
-```
-`This product is AMAZING! I really loved it.`
-
-```{=html}
-</td>
-```
-```{=html}
-<td>
-```
-**`product amazing really loved`**
-
-```{=html}
-</td>
-```
-```{=html}
-</tr>
-```
-```{=html}
+  <tr>
+    <th width="50%" align="center">📝 RAW CUSTOMER REVIEW</th>
+    <th width="50%" align="center">✨ CLEANED REVIEW</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <i>This product is AMAZING! I really loved it.</i>
+    </td>
+    <td align="center">
+      <b>product amazing really loved</b>
+    </td>
+  </tr>
 </table>
-```
-### What happens to the text?
 
-  -----------------------------------------------------------------------
-  Stage                               Purpose
-  ----------------------------------- -----------------------------------
-  **Lowercase conversion**            Converts text to a consistent
-                                      lowercase format
+<h3>⚙️ What Happens to the Text?</h3>
 
-  **HTML / punctuation cleaning**     Removes unwanted markup and
-                                      punctuation
+<table>
+  <tr>
+    <th>Processing Stage</th>
+    <th>Purpose</th>
+  </tr>
+  <tr>
+    <td>🔡 Lowercase Conversion</td>
+    <td>Converts all text into a consistent lowercase format.</td>
+  </tr>
+  <tr>
+    <td>🧹 HTML / Punctuation Cleaning</td>
+    <td>Removes unwanted markup and punctuation.</td>
+  </tr>
+  <tr>
+    <td>✂️ Tokenization</td>
+    <td>Splits text into individual words or tokens.</td>
+  </tr>
+  <tr>
+    <td>🚫 Stopword Removal</td>
+    <td>Removes common English stopwords.</td>
+  </tr>
+  <tr>
+    <td>📖 Lemmatization</td>
+    <td>Converts words into their dictionary form.</td>
+  </tr>
+</table>
 
-  **Tokenization**                    Splits text into individual tokens
-
-  **Stopword removal**                Removes common English stopwords
-
-  **Lemmatization**                   Converts words to their dictionary
-                                      form
-  -----------------------------------------------------------------------
-
-```{=html}
 <details>
-```
-```{=html}
-<summary>
-```
-🧪 Example: cleaned text output
-```{=html}
-</summary>
-```
-``` text
-Original:
-This product is AMAZING! I really loved it.
+  <summary><b>🧪 Explore the cleaned text example</b></summary>
 
-Cleaned:
-product amazing really loved
-```
+  **Original review**
 
-```{=html}
+  `This product is AMAZING! I really loved it.`
+
+  **After preprocessing**
+
+  `product amazing really loved`
+
+  **Result:** The review is converted into a cleaner text representation for the next NLP stage.
 </details>
-```
-> **NLP consideration:** Stopword removal can remove negation terms such
-> as "not". Negation can change the meaning of a review, so this is an
-> important limitation to consider when interpreting predictions.
 
-------------------------------------------------------------------------
+> ⚠️ **NLP Consideration — Negation Handling**
+>
+> Stopword removal can remove important negation terms such as `not`. Negation can change the meaning of a review, so this is a limitation to consider when interpreting sentiment predictions.
+---
 
-## 🔢 05 / TF-IDF feature extraction
 
-### Turning words into numerical features
+<h2>🔢 TF-IDF FEATURE EXTRACTION</h2>
 
-``` text
-CLEANED TEXT
-product | amazing | really | loved
-             │
-             ▼
-       TF-IDF VECTORIZER
-             │
-             ▼
-     NUMERICAL FEATURE MATRIX
-```
+<p align="center">
+  <b>Turning words into numerical features</b><br/>
+  <sub>Converting cleaned customer reviews into a machine-learning-ready format.</sub>
+</p>
 
-  TF-IDF detail                       Value
-  --------------------------- -------------
-  Configured `max_features`           5,000
-  Actual transformed matrix     **10 × 66**
-  Rows                           10 reviews
-  Extracted features               66 terms
+<table>
+  <tr>
+    <td align="center">
+      <h3>📝 CLEANED TEXT</h3>
+      <code>product · amazing · really · loved</code>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h2>⬇️</h2>
+      <h3>⚙️ TF-IDF VECTORIZER</h3>
+      <sub>Term frequency and inverse document frequency</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h2>⬇️</h2>
+      <h3>🔢 NUMERICAL FEATURE MATRIX</h3>
+      <sub>Words represented through numerical weights</sub>
+    </td>
+  </tr>
+</table>
 
-> `max_features=5000` is the configured upper limit. The actual dataset
-> transformation produced 66 features.
+<h3>📊 TF-IDF Transformation Details</h3>
 
-```{=html}
+<table>
+  <tr>
+    <th>Metric</th>
+    <th align="center">Value</th>
+  </tr>
+  <tr>
+    <td>Configured <code>max_features</code></td>
+    <td align="center"><b>5,000</b></td>
+  </tr>
+  <tr>
+    <td>Actual transformed matrix</td>
+    <td align="center"><b>10 × 66</b></td>
+  </tr>
+  <tr>
+    <td>Rows (reviews)</td>
+    <td align="center"><b>10</b></td>
+  </tr>
+  <tr>
+    <td>Extracted features (terms)</td>
+    <td align="center"><b>66</b></td>
+  </tr>
+</table>
+
+<p align="center">
+  <b>10 Reviews × 66 Features</b>
+</p>
+
+> 💡 **Important:** `max_features=5000` is the configured upper limit, not the actual feature count. The original dataset transformation produced 66 features.
+
 <details>
-```
-```{=html}
-<summary>
-```
-📘 What does TF-IDF do?
-```{=html}
-</summary>
-```
-TF-IDF stands for **Term Frequency--Inverse Document Frequency**. It
-assigns a numerical weight to words based on their frequency in a
-document and how common they are across the document collection. This
-representation allows machine-learning models to work with text.
+  <summary><b>📘 What does TF-IDF do?</b></summary>
 
-```{=html}
+  **TF-IDF** stands for Term Frequency–Inverse Document Frequency.
+
+  It assigns numerical weights to words based on:
+  - **Term Frequency (TF):** How frequently a word appears in a document.
+  - **Inverse Document Frequency (IDF):** How informative or uncommon that word is across the document collection.
+
+  These numerical representations allow machine-learning algorithms to process text data.
+
 </details>
-```
+---
 
-------------------------------------------------------------------------
 
-## 🤖 06 / Model lab
+<h2>🤖 MODEL LAB</h2>
 
-### TWO MODELS · ONE CLASSIFICATION TASK
+<p align="center">
+  <b>TWO MODELS · ONE CLASSIFICATION TASK</b><br/>
+  <sub>Comparing two machine-learning approaches for customer review sentiment classification.</sub>
+</p>
 
-```{=html}
 <table>
-```
-```{=html}
-<tr>
-```
-```{=html}
-<td width="50%" valign="top">
-```
-### 🟠 Multinomial Naive Bayes
-
-A probabilistic classification algorithm often used for text
-classification.
-
-**In this project:** Learns patterns from the TF-IDF features to
-classify reviews.
-
-```{=html}
-</td>
-```
-```{=html}
-<td width="50%" valign="top">
-```
-### 🔵 Logistic Regression
-
-A supervised learning algorithm that estimates class probabilities for
-classification.
-
-**In this project:** Provides a second classifier for comparison.
-
-```{=html}
-</td>
-```
-```{=html}
-</tr>
-```
-```{=html}
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h2>🟠</h2>
+      <h3>Multinomial Naive Bayes</h3>
+      <p>A probabilistic classification algorithm commonly used for text classification.</p>
+      <hr/>
+      <b>In this project</b>
+      <p>Learns patterns from TF-IDF features to classify customer reviews.</p>
+      <p><code>MultinomialNB()</code></p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h2>🔵</h2>
+      <h3>Logistic Regression</h3>
+      <p>A supervised learning algorithm that estimates class probabilities for classification.</p>
+      <hr/>
+      <b>In this project</b>
+      <p>Provides a second classifier for comparison using the same text features.</p>
+      <p><code>LogisticRegression()</code></p>
+    </td>
+  </tr>
 </table>
-```
-### Model evaluation
 
-The notebook evaluates the classifiers using:
 
-  Metric / visual             What it tells us
-  --------------------------- --------------------------------------------
-  **Accuracy**                Overall proportion of correct predictions
-  **Precision**               How many predicted positives are correct
-  **Recall**                  How many actual positives are identified
-  **F1-score**                Balance between precision and recall
-  **Confusion matrix**        Correct and incorrect predictions by class
-  **Classification report**   Detailed class-wise metrics
+<h3>📊 Model Evaluation Dashboard</h3>
 
-> **Important:** This is a very small dataset. Its evaluation results
-> are useful for demonstrating the workflow, but they should not be
-> interpreted as reliable real-world performance estimates. Add the
-> exact scores from your executed notebook output before publishing this
-> README.
+<p align="center">
+  <sub>The notebook evaluates both classifiers using these metrics and visual tools.</sub>
+</p>
 
-------------------------------------------------------------------------
-
-## 💬 07 / Live sentiment prediction
-
-The notebook includes a custom `predict_sentiment()` function.
-
-``` text
-       ENTER A CUSTOMER REVIEW
-                  │
-                  ▼
-        TF-IDF TRANSFORMATION
-                  │
-          ┌───────┴────────┐
-          ▼                ▼
-     NAIVE BAYES      LOGISTIC REGRESSION
-          │                │
-          ▼                ▼
-      PREDICTION        PREDICTION
-          └───────┬────────┘
-                  ▼
-          POSITIVE / NEGATIVE
-```
-
-**Example input**
-
-> "This product is amazing and I love it!"
-
-The function transforms the review using the fitted TF-IDF vectorizer
-and returns the model's predicted sentiment. Run the notebook to test
-your own review text.
-
-------------------------------------------------------------------------
-
-## 🧰 08 / Technology stack
-
-::: {align="center"}
-```{=html}
 <table>
-```
-```{=html}
-<tr>
-```
-```{=html}
-<td align="center" bgcolor="#DCEBFF">
-```
-🐍 **Python**
-
-```{=html}
-</td>
-```
-```{=html}
-<td align="center" bgcolor="#D9F3E5">
-```
-📚 **NLTK**
-
-```{=html}
-</td>
-```
-```{=html}
-<td align="center" bgcolor="#FCE4D5">
-```
-🧠 **Scikit-learn**
-
-```{=html}
-</td>
-```
-```{=html}
-</tr>
-```
-```{=html}
-<tr>
-```
-```{=html}
-<td align="center" bgcolor="#FFF0C9">
-```
-🐼 **Pandas**
-
-```{=html}
-</td>
-```
-```{=html}
-<td align="center" bgcolor="#FBE0EB">
-```
-🔢 **NumPy**
-
-```{=html}
-</td>
-```
-```{=html}
-<td align="center" bgcolor="#E5E0FF">
-```
-📊 **Matplotlib**
-
-```{=html}
-</td>
-```
-```{=html}
-</tr>
-```
-```{=html}
+  <tr>
+    <th>Evaluation Metric</th>
+    <th>What It Tells Us</th>
+  </tr>
+  <tr>
+    <td>🎯 <b>Accuracy</b></td>
+    <td>Overall proportion of correct predictions.</td>
+  </tr>
+  <tr>
+    <td>🔍 <b>Precision</b></td>
+    <td>How many predicted positive reviews are actually positive.</td>
+  </tr>
+  <tr>
+    <td>📡 <b>Recall</b></td>
+    <td>How many actual positive reviews are correctly identified.</td>
+  </tr>
+  <tr>
+    <td>⚖️ <b>F1-score</b></td>
+    <td>Balance between precision and recall.</td>
+  </tr>
+  <tr>
+    <td>🧩 <b>Confusion Matrix</b></td>
+    <td>Displays correct and incorrect predictions by class.</td>
+  </tr>
+  <tr>
+    <td>📋 <b>Classification Report</b></td>
+    <td>Provides detailed class-wise evaluation metrics.</td>
+  </tr>
 </table>
-```
-:::
 
-  Tool               Role in the project
-  ------------------ ---------------------------------------
-  **Python**         Main programming language
-  **NLTK**           Stopwords and WordNet lemmatization
-  **Scikit-learn**   TF-IDF, model training and evaluation
-  **Pandas**         Dataset loading and manipulation
-  **NumPy**          Numerical operations
-  **Matplotlib**     Data and evaluation visualizations
+<details>
+  <summary><b>🔬 How are the two models compared?</b></summary>
 
-------------------------------------------------------------------------
+  Both classifiers are trained using the TF-IDF text features. Their predictions are evaluated using the same test data and evaluation metrics.
 
-## 🗃️ 09 / Repository structure
+  This makes it possible to compare their classification behaviour.
+</details>
 
-``` text
-Datheon_NLP_Sentiment_Classification/
-│
-├── NLP_Sentiment_Classification_TFIDF.ipynb
-├── sentiment_reviews.csv        # Include only if redistribution is permitted
-└── README.md
-```
+> ⚠️ **Dataset limitation:** The binary classification dataset contains only 9 reviews. Evaluation results demonstrate the machine-learning workflow but are not reliable estimates of real-world performance. Add the exact scores from your executed notebook before publishing.
+---
 
-If the company-provided CSV cannot be redistributed, keep it out of the
-public repository and follow the authorized dataset access instructions.
 
-------------------------------------------------------------------------
+<h2 align="center">🧰 TECHNOLOGY STACK</h2>
 
-## 🚀 10 / Run the project
+<p align="center">
+  <i>Tools and libraries used to build the NLP sentiment classification pipeline.</i>
+</p>
 
-### 1. Clone the repository
-
-``` bash
-git clone https://github.com/HiteshriGondane/Datheon_NLP_Sentiment_Classification.git
-```
-
-### 2. Install dependencies
-
-``` bash
-pip install pandas numpy nltk scikit-learn matplotlib seaborn jupyter
-```
-
-### 3. Launch Jupyter Notebook
-
-``` bash
-jupyter notebook
-```
-
-### 4. Open the notebook
-
-Open `NLP_Sentiment_Classification_TFIDF.ipynb` and execute the cells in
-order. Make sure the dataset is available at the file path expected by
-the notebook.
-
-------------------------------------------------------------------------
-
-## 🌟 11 / Project highlights
-
-```{=html}
 <table>
-```
-```{=html}
-<tr>
-```
-```{=html}
-<td width="50%" valign="top">
-```
-### 🧹 Text understanding
-
-Applied text cleaning, tokenization, stopword removal and lemmatization.
-
-```{=html}
-</td>
-```
-```{=html}
-<td width="50%" valign="top">
-```
-### 🔢 Feature engineering
-
-Transformed customer reviews into TF-IDF numerical features.
-
-```{=html}
-</td>
-```
-```{=html}
-</tr>
-```
-```{=html}
-<tr>
-```
-```{=html}
-<td width="50%" valign="top">
-```
-### 🤖 Machine learning
-
-Trained and compared two classification algorithms.
-
-```{=html}
-</td>
-```
-```{=html}
-<td width="50%" valign="top">
-```
-### 📈 Evaluation
-
-Used classification metrics and confusion matrices to inspect model
-behaviour.
-
-```{=html}
-</td>
-```
-```{=html}
-</tr>
-```
-```{=html}
+  <tr>
+    <td align="center" bgcolor="#DCEBFF" width="33%">
+      <h2>🐍</h2>
+      <b>Python</b>
+    </td>
+    <td align="center" bgcolor="#D9F3E5" width="33%">
+      <h2>📚</h2>
+      <b>NLTK</b>
+    </td>
+    <td align="center" bgcolor="#FCE4D5" width="33%">
+      <h2>🧠</h2>
+      <b>Scikit-learn</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" bgcolor="#FFF0C9">
+      <h2>🐼</h2>
+      <b>Pandas</b>
+    </td>
+    <td align="center" bgcolor="#FBE0EB">
+      <h2>🔢</h2>
+      <b>NumPy</b>
+    </td>
+    <td align="center" bgcolor="#E5E0FF">
+      <h2>📊</h2>
+      <b>Matplotlib</b>
+    </td>
+  </tr>
 </table>
-```
-### What I practised
 
--   Natural Language Processing fundamentals
--   Text preprocessing and feature extraction
--   Supervised machine-learning classification
--   Model evaluation and comparison
--   Prediction on new text input
+<h3>⚙️ Tools & Their Roles</h3>
 
-------------------------------------------------------------------------
+<table>
+  <tr>
+    <th>Technology</th>
+    <th>Role in the Project</th>
+  </tr>
+  <tr>
+    <td>🐍 <b>Python</b></td>
+    <td>Main programming language.</td>
+  </tr>
+  <tr>
+    <td>📚 <b>NLTK</b></td>
+    <td>Stopword removal and WordNet lemmatization.</td>
+  </tr>
+  <tr>
+    <td>🧠 <b>Scikit-learn</b></td>
+    <td>TF-IDF vectorization, model training and evaluation.</td>
+  </tr>
+  <tr>
+    <td>🐼 <b>Pandas</b></td>
+    <td>Dataset loading and manipulation.</td>
+  </tr>
+  <tr>
+    <td>🔢 <b>NumPy</b></td>
+    <td>Numerical operations.</td>
+  </tr>
+  <tr>
+    <td>📊 <b>Matplotlib</b></td>
+    <td>Data and evaluation visualizations.</td>
+  </tr>
+</table>
 
-## 💜 12 / Internship acknowledgement
 
-::: {align="center"}
-### DATHEON
 
-**Artificial Intelligence, Machine Learning & Data Science Internship**
+<h2 align="center">🌟 PROJECT HIGHLIGHTS</h2>
 
-Project: **NLP Sentiment Classification using TF-IDF**
+<p align="center">
+  <i>Key concepts and practical skills demonstrated through this project.</i>
+</p>
 
-Built as part of my internship learning journey.
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h2>🧹</h2>
+      <h3>Text Understanding</h3>
+      <p>Applied text cleaning, tokenization, stopword removal and lemmatization to prepare customer reviews.</p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h2>🔢</h2>
+      <h3>Feature Engineering</h3>
+      <p>Transformed customer reviews into numerical TF-IDF features for machine-learning models.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h2>🤖</h2>
+      <h3>Machine Learning</h3>
+      <p>Trained and compared Multinomial Naive Bayes and Logistic Regression classifiers.</p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h2>📈</h2>
+      <h3>Model Evaluation</h3>
+      <p>Used classification metrics and confusion matrices to inspect model behaviour.</p>
+    </td>
+  </tr>
+</table>
 
-------------------------------------------------------------------------
+<h3 align="center">💡 What I Practised</h3>
 
-### 👩‍💻 Hiteshri Gondane
+<table>
+  <tr>
+    <td align="center">📝<br/><b>NLP Fundamentals</b></td>
+    <td align="center">🧹<br/><b>Text Preprocessing</b></td>
+    <td align="center">🔢<br/><b>Feature Extraction</b></td>
+  </tr>
+  <tr>
+    <td align="center">🤖<br/><b>Supervised Learning</b></td>
+    <td align="center">📊<br/><b>Model Evaluation</b></td>
+    <td align="center">✨<br/><b>Text Prediction</b></td>
+  </tr>
+</table>
 
-**B.Tech Student · Data Science**
 
-[![GitHub](https://img.shields.io/badge/GitHub-HiteshriGondane-181717?style=for-the-badge&logo=github)](https://github.com/HiteshriGondane)
+<hr/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/hiteshri-gondane-330a06342/)
+<h2 align="center">💜 INTERNSHIP ACKNOWLEDGEMENT</h2>
 
-### 💜 THANK YOU FOR VISITING!
+<p align="center">
+  <b>DATHEON</b><br/>
+  Artificial Intelligence, Machine Learning &amp; Data Science Internship
+</p>
 
-*Keep learning · Keep building · Keep growing*
-:::
+<p align="center">
+  <b>Project:</b> NLP Sentiment Classification using TF-IDF<br/>
+  <i>Built as part of my internship learning journey.</i>
+</p>
+
+<br/>
+
+<p align="center">
+  <b>👩‍💻 Hiteshri Gondane</b><br/>
+  B.Tech Student · Data Science
+</p>
+
+<p align="center">
+  <a href="https://github.com/HiteshriGondane">
+    <img src="https://img.shields.io/badge/GitHub-HiteshriGondane-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/hiteshri-gondane-330a06342/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
+
+<p align="center">
+  <sub>THANK YOU FOR VISITING MY PROJECT 💜</sub>
+</p>
+
+<hr/>
