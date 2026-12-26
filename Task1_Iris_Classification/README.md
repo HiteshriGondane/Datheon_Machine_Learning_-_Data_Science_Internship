@@ -3,10 +3,10 @@
 ![Iris Botanical Banner](https://capsule-render.vercel.app/api?type=waving&color=0:EDF5E8,50:F8E8EF,100:E8DDF5&height=180&section=header&text=IRIS%20FLOWER%20CLASSIFICATION&fontSize=32&fontColor=405B49)
 
 <p align="center">
-  ![Datheon](https://img.shields.io/badge/Internship-Datheon-789B76?style=for-the-badge)
-  ![Machine Learning](https://img.shields.io/badge/Domain-Machine_Learning-C58DAA?style=for-the-badge)
-  ![Week 1](https://img.shields.io/badge/Task-Week_1-F0B9A8?style=for-the-badge)
-  ![Completed](https://img.shields.io/badge/Status-Completed-719B82?style=for-the-badge)
+  <img src="https://img.shields.io/badge/Internship-Datheon-789B76?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Domain-Machine_Learning-C58DAA?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Task-Week_1-F0B9A8?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Completed-719B82?style=for-the-badge" />
 </p>
 
 <p align="center"><i>🌿 Turning flower measurements into intelligent predictions.</i></p>
